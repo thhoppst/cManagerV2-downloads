@@ -4,7 +4,7 @@
 ![Build](https://img.shields.io/badge/Build-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 [![Downloads](https://img.shields.io/github/downloads/thhoppst/cManagerV2-downloads/total?label=Downloads&style=for-the-badge&color=8E24AA)](https://github.com/thhoppst/cManagerV2-downloads/releases)
 ![Plattformen](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-001F3F?style=for-the-badge&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-33-2F3241?style=for-the-badge&logo=electron&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-45-2F3241?style=for-the-badge&logo=electron&logoColor=white)
 
 Dieses Repo enthält ausschließlich die fertigen **Installer-Binaries** von
 **C64Manager V2** – kein Source-Code.
